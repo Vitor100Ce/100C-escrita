@@ -1,15 +1,15 @@
 ---
 title: Pandora Anacrônica
-subtitle: Ficção especulativa sobre um astrônomo solitário e transmissões impossíveis.
-author: Seu Nome
+subtitle: 
+author: 100C
 status: Em publicação
-schedule: Capítulos quinzenais
-genre: Ficção Científica, Mistério, Poético
+schedule: 
+genre: Ficção Científica, Mistério, Fantasia
 year: 2026
-monogram: CO
-coverColor: '#29495c'
+monogram: .
+coverColor: '#e66363'
 featured: true
-order: 2
+order: 0
 ---
 
-Em uma estação meteorológica abandonada no litoral sul, Mateus passa as noites catalogando sinais de rádio perdidos. Tudo muda quando uma transmissão em código Morse começa a responder suas anotações diárias — assinadas com uma data de trinta anos no futuro.
+Sinopse
