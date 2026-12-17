@@ -90,9 +90,9 @@ npm run build
 
 O projeto já inclui o workflow `.github/workflows/deploy.yml` e gera `dist/404.html` automaticamente no build para que rotas diretas e atualizações de página (`F5`) funcionem sem erro 404.
 
-1. Suba o projeto para um repositório no GitHub (branch `main`).
-2. No repositório, acesse **Settings → Pages** e em **Build and deployment → Source** selecione **GitHub Actions**.
-3. A cada push na `main`, o site será compilado e publicado automaticamente com o `base` correto do repositório.
+1. Suba o projeto para um repositório **público** no GitHub (branch `main`; repositórios privados exigem plano pago do GitHub para usar Pages).
+2. Antes de rodar o workflow, no repositório acesse **Settings → Pages** e em **Build and deployment → Source** selecione **GitHub Actions**.
+3. A cada push na `main` (ou clicando em **Run workflow** na aba **Actions**), o site será compilado e publicado automaticamente com o `base` correto do repositório.
 
 ## Estatísticas de acesso (GoatCounter)
 
